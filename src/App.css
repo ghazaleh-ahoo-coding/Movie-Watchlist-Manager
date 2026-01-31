@@ -1,0 +1,219 @@
+/* ---------- RESET & BASE ---------- */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  color: #1f2933;
+}
+
+.appContainer {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 16px;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.sectionTitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* ---------- FORM ---------- */
+.field {
+  margin-bottom: 16px;
+}
+
+.label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #4b5563;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* ---------- ERROR ---------- */
+.error {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #dc2626;
+}
+
+/* ---------- CUSTOM DROPDOWN ---------- */
+.customDropdown {
+  position: relative;
+}
+
+.dropdownSelect {
+  border: 1px solid #d1d5db;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+}
+
+.dropdownSelect:hover {
+  border-color: #2563eb;
+}
+
+.arrow {
+  font-size: 0.7rem;
+  color: #6b7280;
+}
+
+.dropdownList {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  list-style: none;
+  padding: 4px 0;
+  z-index: 20;
+}
+
+.dropdownList li {
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.dropdownList li:hover {
+  background: #f3f4f6;
+}
+
+.dropdownList li.selected {
+  background: #2563eb;
+  color: white;
+}
+
+/* ---------- FILTER ---------- */
+.filterContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filterBtn {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.filterBtn.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* ---------- MOVIE LIST ---------- */
+.movieList {
+  list-style: none;
+  padding: 0;
+}
+
+.movieItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 10px;
+  background: #f9fafb;
+  margin-bottom: 12px;
+}
+
+.movieTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.movieGenre {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* ---------- STATUS ---------- */
+.statusBadge {
+  margin-top: 6px;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.statusBadge.watched {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.statusBadge.unwatched {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ---------- ACTIONS ---------- */
+.movieActions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  background: #2563eb;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+}
+
+.deleteBtn {
+  background: #dc2626;
+}
+
+/* ---------- SUMMARY ---------- */
+.summaryContainer p {
+  margin: 6px 0;
+}
+
+/* ---------- EMPTY ---------- */
+.emptyMessage {
+  text-align: center;
+  color: #6b7280;
+}
